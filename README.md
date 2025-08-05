@@ -25,6 +25,3 @@ To learn how to discover open ports on devices in the local network and understa
 This task enhanced my basic network reconnaissance skills and understanding of network service exposure.
 
 ---
-
-*This README was created as part of the Elevate Labs Cyber Security Internship (MSME).*
-
